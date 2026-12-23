@@ -1,6 +1,6 @@
 # The scoria mark, measured and specified
 
-What this file is: the measurements taken off Anya's `docs/img/anya_v0_base.svg`,
+What this file is: the measurements taken off Anya's `img/anya_v0_base.svg`,
 and the algorithm the generator in this crate implements from them. Every number
 below was measured, not estimated. When the generator and this file disagree,
 measure the artwork again and fix whichever is wrong.

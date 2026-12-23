@@ -1,6 +1,6 @@
 //! Procedural scoria: a generator for the logo mark Anya drew by hand.
 //!
-//! The target is `docs/img/anya_v0_base.svg` — a lumpy volcanic chunk with a
+//! The target is `img/anya_v0_base.svg` — a lumpy volcanic chunk with a
 //! heavy dark outline, flat three-tone orange faceting and a handful of gas
 //! holes. Everything here is built to reproduce that visual language from a
 //! seed, in the spirit of Tyler Hobbs's Fidenza: one flow field drives the

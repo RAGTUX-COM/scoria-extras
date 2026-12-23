@@ -1,6 +1,6 @@
-# Standalone: this crate lives inside the scoria repository but outside its
-# cargo workspace, so `cargo test --workspace` at the root never builds it and
-# it never pulls gpui. The empty [workspace] table is what detaches it.
+# Standalone: every extra in this repository is its own crate with its own
+# lockfile. The empty [workspace] table keeps cargo from looking for a
+# workspace in a parent directory.
 [workspace]
 
 [package]

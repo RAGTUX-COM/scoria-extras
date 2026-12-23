@@ -461,10 +461,9 @@ tests/quality.rs      structural invariants of the emitted text, 200 seeds
 
 ## A note on the build
 
-This crate sits inside the scoria repository but **outside** its cargo
-workspace - the empty `[workspace]` table in `Cargo.toml` is what detaches it.
-So `cargo test --workspace` at the repository root never builds it, and it
-never pulls gpui. Build and test it from this directory:
+This crate stands alone in the scoria-extras repository - the empty
+`[workspace]` table in `Cargo.toml` keeps cargo from looking for a workspace
+above it. Build and test it from this directory:
 
 ```sh
 cargo build && cargo test
