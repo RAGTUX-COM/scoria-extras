@@ -1,5 +1,5 @@
 # The extism route's guest: a plain core module for wasm32-unknown-unknown on
-# extism-pdk, JSON in and out. Outside the scoria workspace.
+# extism-pdk, JSON in and out. Its own workspace: the empty [workspace] table.
 [workspace]
 
 [package]

@@ -1,6 +1,6 @@
 # The WIT route's guest: a core module for wasm32-unknown-unknown with
 # wit-bindgen's exports, wrapped into a component by `wasm-tools component new`
-# (see ../run.sh). Outside the scoria workspace: the empty [workspace] table.
+# (see ../run.sh). Its own workspace: the empty [workspace] table.
 [workspace]
 
 [package]

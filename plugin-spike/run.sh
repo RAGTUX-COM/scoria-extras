@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
-# The plugin runtime spike (docs/scoria/Plugin SDK.md, "Spike"). Run inside the
+# The plugin runtime spike (Scoria's docs/scoria/Plugin SDK.md, "Spike"). Run inside the
 # spike's shell, from anywhere:
 #
-#   nix-shell tools/plugin-spike/shell.nix --run 'tools/plugin-spike/run.sh all'
+#   nix-shell plugin-spike/shell.nix --run 'plugin-spike/run.sh all'
 #
 # Steps: toolchain | guests | builds | bench | all. Everything lands in
-# tools/plugin-spike/target (cargo, and a rustup home of its own, so nothing
-# outside the folder changes) and tools/plugin-spike/out (the guests, the
+# plugin-spike/target (cargo, and a rustup home of its own, so nothing
+# outside the folder changes) and plugin-spike/out (the guests, the
 # precompiled components, results.txt).
 #
 # The toolchain is rustup's, not the system rustc: wasmtime 49 needs rustc
